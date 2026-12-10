@@ -2,9 +2,9 @@
  * Group 7
  * Members:
  * 1. Mikail Adisena - 2606779230
- * 2. Haekal Keiji - [ADD NPM]
- * 3. Doni Silaban - [ADD NPM]
- * 4. Lyu Haoran - [ADD NPM]
+ * 2. Haekal Keiji - 2606778783 
+ * 3. Doni Silaban - 2606792724
+ * 4. Lyu Haoran - 2606899115 
  * Assignment: PA - Final Project
  * Description: Shared declarations for the Automatic Juicer Simulator.
  */
